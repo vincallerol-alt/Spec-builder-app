@@ -1,0 +1,52 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install npm dependencies",
+			"type": "shell",
+			"command": "npm install",
+			"args": [],
+			"problemMatcher": [
+				"$eslint-stylish"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run Vite dev server",
+			"type": "shell",
+			"command": "npm run dev",
+			"args": [],
+			"isBackground": true,
+			"problemMatcher": [
+				"$tsc"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Install API deps",
+			"type": "shell",
+			"command": "npm install cors dotenv express openai concurrently --save-dev=false",
+			"args": [],
+			"group": "build"
+		},
+		{
+			"label": "Run client and AI servers",
+			"type": "shell",
+			"command": "npm run dev:all",
+			"args": [],
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "Start AI server (Gemini)",
+			"type": "shell",
+			"command": "npm run dev:server",
+			"args": [],
+			"isBackground": true,
+			"problemMatcher": [
+				"$tsc"
+			],
+			"group": "build"
+		}
+	]
+}
